@@ -7,13 +7,13 @@ class LaunchctlTui < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/KristijanZic/launchctl-tui/releases/download/v0.1.0/launchctl-tui-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "e429c20cf5d4443aa7092efc2a132d208caeeb4747c814af6182c29122bad716"
+      url "https://github.com/KristijanZic/launchctl-tui/releases/download/v0.1.1/launchctl-tui-0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "d094785bb5cbd19c4d526f44e410350a0550825469a568c08258ac03c901df01"
     end
 
     on_intel do
-      url "https://github.com/KristijanZic/launchctl-tui/releases/download/v0.1.0/launchctl-tui-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "b2d0bf4a8264e5bad57ed9f606fa7e3b8d0ddff8eda408d64e83d11a00d9b05e"
+      url "https://github.com/KristijanZic/launchctl-tui/releases/download/v0.1.1/launchctl-tui-0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "9b515638b4b094150a7d694e62ad55b143cae46140cf54b91be83214cb0ed842"
     end
   end
 
